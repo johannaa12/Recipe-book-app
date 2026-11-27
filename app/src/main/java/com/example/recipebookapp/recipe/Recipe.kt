@@ -1,4 +1,4 @@
-package com.example.myweatherapp.recipe
+package com.example.recipebookapp.recipe
 
 data class Recipe(
     val title: String,

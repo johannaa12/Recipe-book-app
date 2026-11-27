@@ -1,4 +1,4 @@
-package com.example.myweatherapp.recipe
+package com.example.recipebookapp.recipe
 
 enum class Flavor(val displayName: String) {
     SAVORY("Savory"),

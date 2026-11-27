@@ -1,4 +1,4 @@
-package com.example.myweatherapp
+package com.example.recipebookapp
 
 import android.os.Bundle
 import android.widget.Button
@@ -8,10 +8,10 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.example.myweatherapp.recipe.Flavor
-import com.example.myweatherapp.recipe.Recipe
-import com.example.myweatherapp.recipe.RecipeAdapter
-import com.example.myweatherapp.recipe.RecipeListItem
+import com.example.recipebookapp.recipe.Flavor
+import com.example.recipebookapp.recipe.Recipe
+import com.example.recipebookapp.recipe.RecipeAdapter
+import com.example.recipebookapp.recipe.RecipeListItem
 
 class MainActivity : AppCompatActivity() {
 

@@ -1,4 +1,4 @@
-package com.example.myweatherapp.recipe
+package com.example.recipebookapp.recipe
 
 sealed class RecipeListItem {
     data class FlavorHeader(val flavor: Flavor) : RecipeListItem()

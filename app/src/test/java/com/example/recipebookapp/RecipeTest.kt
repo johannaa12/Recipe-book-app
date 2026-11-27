@@ -1,8 +1,8 @@
-package com.example.myweatherapp
+package com.example.recipebookapp
 
-import com.example.myweatherapp.recipe.Flavor
-import com.example.myweatherapp.recipe.Recipe
-import com.example.myweatherapp.recipe.RecipeListItem
+import com.example.recipebookapp.recipe.Flavor
+import com.example.recipebookapp.recipe.Recipe
+import com.example.recipebookapp.recipe.RecipeListItem
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

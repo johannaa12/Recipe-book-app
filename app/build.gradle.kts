@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myweatherapp"
+    namespace = "com.example.recipebookapp"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.myweatherapp"
+        applicationId = "com.example.recipebookapp"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
