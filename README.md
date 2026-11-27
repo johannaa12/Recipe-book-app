@@ -1,14 +1,14 @@
-# Recipe Book & Weather App
+# Recipe Book App
 
-An Android application containing **Lab Activity 4.1: Recipe Book** with `RecyclerView`, item grouping by flavor, `AlertDialog` detail inspection, swipe-to-delete (`ItemTouchHelper`), and recipe addition forms.
+An Android application implementing **Lab Activity 4.1: Recipe Book** featuring `RecyclerView` with item grouping by flavor headers, `AlertDialog` for recipe detail inspection, swipe-to-delete with `ItemTouchHelper`, and recipe addition forms.
 
 ---
 
-## 📱 Features (Lab Activity 4.1 - Recipe Book)
+## 📱 Features
 
 - **RecyclerView with Grouped Headers**: Displays recipes categorized under **Savory** and **Sweet** flavor headers.
 - **Add Sweet or Savory Recipes**: Input fields for Recipe Title and Recipe Description, with buttons to dynamically append recipes under their respective flavor section (`ADD SAVORY`, `ADD SWEET`).
-- **Form Reset**: Automatically clears the input fields after a recipe is added.
+- **Form Reset**: Automatically clears input fields after a recipe is added.
 - **Recipe Description Dialog**: Clicking any recipe item pops up an `AlertDialog` displaying its title and detailed description.
 - **Swipe-to-Delete (`ItemTouchHelper`)**: Swipe any recipe left or right to remove it from the app (flavor headers are preserved and locked from swiping).
 
@@ -35,12 +35,12 @@ An Android application containing **Lab Activity 4.1: Recipe Book** with `Recycl
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/johannaa12/MyWeatherApp.git
-   cd MyWeatherApp
+   git clone https://github.com/johannaa12/Recipe-book-app.git
+   cd Recipe-book-app
    ```
 
 2. **Open in Android Studio**:
-   - Open Android Studio and select **Open**, then navigate to the cloned `MyWeatherApp` folder.
+   - Open Android Studio and select **Open**, then navigate to the cloned `Recipe-book-app` folder.
    - Allow Gradle sync to complete.
 
 3. **Run the App**:
